@@ -1,0 +1,34 @@
+name: Deploy to HostArmada
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Turned off until the FTP secrets exist: set repository variable DEPLOY_ENABLED to true.
+    if: ${{ vars.DEPLOY_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Upload changed files by FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./public/
+          # Start with a staging folder. Change this repository variable to the live web root only at cutover.
+          server-dir: ${{ vars.FTP_SERVER_DIR || './static-preview/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
