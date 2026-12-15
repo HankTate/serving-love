@@ -7,7 +7,7 @@
   --r:14px;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px}
+html{scroll-padding-top:20px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--red)}
@@ -25,24 +25,26 @@ p{margin:0 0 1em}
 .skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#fff;padding:8px 14px;z-index:99}
 .skip:focus{left:8px}
 
-/* header */
-.top{position:sticky;top:0;z-index:50;background:var(--red-deep);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-.bar{display:flex;align-items:center;gap:16px;min-height:68px}
-.brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:700 24px var(--serif);margin-right:auto}
-.brand img{height:52px;width:auto}
-@media(max-width:600px){.brand img{height:42px}}
+/* header: logo centered on top, menu centered below in two rows */
+.top{position:relative;z-index:50;background:var(--red-deep);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.bar{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:12px;padding-bottom:10px}
+.brand{display:block;color:#fff;text-decoration:none}
+.brand img{height:60px;width:auto}
 .fbrand b{color:var(--gold)}
 .menu-btn{display:none;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;font:700 15px var(--sans);padding:8px 14px;border-radius:8px;min-height:44px;cursor:pointer}
-#nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 4px}
-#nav a{display:block;color:#fff;text-decoration:none;font-weight:700;font-size:13.5px;padding:8px 8px;border-radius:6px;white-space:nowrap}
+#nav ul{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 6px;max-width:1000px}
+#nav a{display:block;color:#fff;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.02em;text-transform:uppercase;padding:7px 10px;border-radius:6px;white-space:nowrap}
 #nav a:hover,#nav a[aria-current]{background:rgba(255,255,255,.12);color:#fff}
 #nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--gold)}
-@media(max-width:1180px){
+@media(max-width:899px){
+  .top{position:sticky;top:0}
+  .bar{flex-direction:row;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+  .brand img{height:46px}
   .menu-btn{display:block}
   #nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--red-deep);padding:8px 20px 20px;border-top:1px solid rgba(255,255,255,.15)}
   #nav.open{display:block}
   #nav ul{flex-direction:column;align-items:stretch}
-  #nav a{font-size:17px;padding:12px 10px}
+  #nav a{font-size:17px;padding:12px 10px;text-transform:none;letter-spacing:0}
 }
 
 /* hero + bands */
