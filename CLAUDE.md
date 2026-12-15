@@ -9,3 +9,4 @@
 - Brand: #6B1212 to #8B1A1A hero gradient, gold #C9922A buttons, #F3EDE3 / #FAF7F2 backgrounds, #2A2A2A text, Fraunces headings, Nunito Sans body.
 - Do not change DNS or anything about email. Hosting is HostArmada; deploy is FTP via `.github/workflows/deploy.yml`.
 - After changing `site.css` or `site.js`, bump the `?v=` date on its link in every page so browsers fetch the new file.
+- Every page carries the Google tag GT-KV6J4TKP in <head> (HANK chose to keep analytics). Copy it onto any new page.
