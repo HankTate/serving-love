@@ -503,9 +503,9 @@ def formpage(slug, title, desc, label, h1, lead, h2, fx, notes):
 
 formpage("love-challenge-signup", "Take the LOVE CHALLENGE | Serving.LOVE",
          "Sign up for the free Serving.LOVE Love Challenge. One small act of love, delivered by email from Hank Tate.",
-         "Love Challenge", "Take the LOVE Challenge", "One small act of love a day, for people who want to serve but never know where to start. Sign up and Hank walks it with you by email.",
-         "Sign up", [("Starts", "The day you sign up"), ("The ask", "One act of love, daily"), ("Time", "Under 10 minutes a day"), ("Arrives by", "Email, from Hank at Serving.LOVE"), ("Cost", "Free, always")],
-         '<div class="card"><p class="label">Who this is for</p><h3>Anyone with ten minutes</h3><p>You don\'t need a ministry, a budget, or a plan. You need one person in front of you and the willingness to notice them. That\'s the whole thing.</p></div>' + crisis(CRISIS_TXT))
+         "Love Challenge", "Take the LOVE Challenge", "One small act of love each week, for people who want to serve but never know where to start. Sign up and Hank sends you a new challenge by email every week.",
+         "Sign up", [("Starts", "With the next weekly email"), ("The ask", "One act of love, each week"), ("Time", "A minute to read, a few minutes to do"), ("Arrives by", "Email, from Hank at Serving.LOVE"), ("Cost", "Free, always")],
+         '<div class="card"><p class="label">Who this is for</p><h3>Anyone with a few minutes a week</h3><p>You don\'t need a ministry, a budget, or a plan. You need one person in front of you and the willingness to notice them. That\'s the whole thing.</p></div>' + crisis(CRISIS_TXT))
 formpage("speaking-request", "Invite Hank Tate to Speak | Serving.LOVE",
          "Request Hank Tate for a keynote, workshop, or sermon. Tell us about your event and Hank replies personally, usually within a day or two.",
          "Speaking", "Invite Hank to speak", "Keynotes, workshops, and Sunday mornings. Tell me about your event and I'll reply personally, usually within a day or two.",
