@@ -18,6 +18,7 @@ Inline embeds from `link.pfnls.com`, loaded with `https://link.pfnls.com/js/form
 | /love-challenge-signup/ | 8e1kEAET9ibHI8xi0Xgo |
 | /speaking-request/ | CN9Q95mpXgRaZ7M7yfXh |
 | /discovering-joy-request/ | 0tVXUK8wKO6EilqbjQMJ |
+| /podcasts/ | WqHYg1GNgnURHewO8MIL (PODCAST GUEST Request) |
 | /order-slfj/ | K49mQOmYyi09cPTCEMbf (redirect to books.by/hank-tate is set inside PubFunnels) |
 
 Known bug: `form_embed.js` hides any other iframe whose URL contains `/form`, `/booking`, `/survey`, `/quiz`, `/group` and similar. Rule for this site: no other iframes on a page that loads `form_embed.js`. Video stays as links (YouTube), not embeds.
