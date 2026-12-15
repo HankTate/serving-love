@@ -53,7 +53,7 @@ def header(active):
     items = "".join(f'<li><a href="{h}"{ac if t == active else ""}>{t}</a></li>' for t, h in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-<a class="brand" href="/" aria-label="Serving.LOVE home"><span>Serving.<b>LOVE</b></span></a>
+<a class="brand" href="/"><img src="/assets/img/SL-logo-header.png" alt="Serving.LOVE home" width="500" height="169"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Main"><ul>{items}</ul></nav>
 </div></header>
