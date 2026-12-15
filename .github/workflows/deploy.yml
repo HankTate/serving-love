@@ -11,8 +11,8 @@ concurrency:
 
 jobs:
   deploy:
-    # Turned off until the FTP secrets exist: set repository variable DEPLOY_ENABLED to true.
-    if: ${{ vars.DEPLOY_ENABLED == 'true' }}
+    # Set repository variable DEPLOY_ENABLED to false to pause deploys.
+    if: ${{ vars.DEPLOY_ENABLED != 'false' }}
     runs-on: ubuntu-latest
     steps:
       - name: Get the code

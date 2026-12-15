@@ -29,7 +29,7 @@ Known bug: `form_embed.js` hides any other iframe whose URL contains `/form`, `/
 ## Deploy
 Every push to `main` runs `.github/workflows/deploy.yml`, which uploads `public/` to HostArmada by FTP.
 Secrets (Settings > Secrets and variables > Actions): `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`.
-Variables: `DEPLOY_ENABLED` (set to `true` once the secrets are in; until then the workflow skips), `FTP_SERVER_DIR` (default `./static-preview/`, a staging folder), `FTP_PROTOCOL` (default `ftps`; set to `ftp` if HostArmada refuses FTPS).
+Variables: `DEPLOY_ENABLED` (set to `false` to pause deploys), `FTP_SERVER_DIR` (default `./static-preview/`, a staging folder), `FTP_PROTOCOL` (default `ftps`; set to `ftp` if HostArmada refuses FTPS).
 
 ### Cutover (later, together)
 1. Staging: in cPanel, create a subdomain (for example `preview.serving.love`) whose document root is the staging folder, so root-relative links like `/assets/...` work. This adds one record inside HostArmada's own DNS zone; nothing moves and mail records are untouched. Check the site there.
