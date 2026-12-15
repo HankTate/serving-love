@@ -8,3 +8,4 @@
 - When adding or renaming a page: update the nav on every page, `sitemap.xml`, and give it a meta description, canonical, Open Graph tags and JSON-LD.
 - Brand: #6B1212 to #8B1A1A hero gradient, gold #C9922A buttons, #F3EDE3 / #FAF7F2 backgrounds, #2A2A2A text, Fraunces headings, Nunito Sans body.
 - Do not change DNS or anything about email. Hosting is HostArmada; deploy is FTP via `.github/workflows/deploy.yml`.
+- After changing `site.css` or `site.js`, bump the `?v=` date on its link in every page so browsers fetch the new file.
