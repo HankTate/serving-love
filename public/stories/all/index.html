@@ -126,7 +126,7 @@ gtag('js',new Date());gtag('config','GT-KV6J4TKP');</script>
       var b=document.createElement('button');b.type='button';b.className='story-more';b.textContent='Read more';b.hidden=true;
       b.addEventListener('click',function(){var open=a.classList.toggle('clamp');b.textContent=open?'Read more':'Show less';});
       a.appendChild(b);
-      var by=document.createElement('p');by.className='note story-by';by.textContent='Shared by '+(x.name||'Anonymous')+(x.town?', '+x.town:'');a.appendChild(by);
+      var by=document.createElement('p');by.className='note story-by';by.textContent=x.credit?x.credit:'Shared by '+(x.name||'Anonymous')+(x.town?', '+x.town:'');a.appendChild(by);
       list.appendChild(a);
     });
     function measure(){list.querySelectorAll('.story-card').forEach(function(c){var t=c.querySelector('.story-text'),b=c.querySelector('.story-more');if(c.classList.contains('clamp'))b.hidden=!(t.scrollHeight>t.clientHeight+2);});}
