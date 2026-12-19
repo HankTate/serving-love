@@ -75,6 +75,15 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
 gtag('js',new Date());gtag('config','GT-KV6J4TKP');</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=GT-KV6J4TKP"></script>
+<style>
+.story-card{display:flex;flex-direction:column}
+.story-card h3{margin-bottom:.4em}
+.story-text{white-space:pre-line;margin:0}
+.story-card.clamp .story-text{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.story-more{align-self:flex-start;background:none;border:0;padding:8px 0;color:var(--red);font:inherit;font-weight:800;cursor:pointer;min-height:44px}
+.story-by{margin-top:auto;padding-top:12px}
+.story-empty{max-width:640px}
+</style>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
@@ -83,19 +92,20 @@ gtag('js',new Date());gtag('config','GT-KV6J4TKP');</script>
 <nav id="nav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/about-hank-tate/">About</a></li><li><a href="/the-book/">The Book</a></li><li><a href="/reviews/">Reviews</a></li><li><a href="/love-challenge/">Love Challenge</a></li><li><a href="/stories/" aria-current="page">Stories</a></li><li><a href="/discovering-joy/">Discovering Joy</a></li><li><a href="/speaking-workshops/">Speaking &amp; Workshops</a></li><li><a href="/pennies-for-praise/">Pennies for Praise</a></li><li><a href="/encouragement/">Encouragement</a></li><li><a href="/podcasts/">Podcasts</a></li><li><a href="/get-involved/">Get Involved</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
 </div></header>
 <main id="main"><section class="hero"><div class="wrap">
-<p class="label">Share a Story</p><h1>Tell everyone about the lovingkindness you have seen</h1><p class="lead">A stranger who paid for groceries. A neighbor who showed up with a meal. A coworker who noticed. Small acts of love deserve to be told, because every story makes it easier for someone else to try.</p>
+<p class="label">Stories</p><h1>Stories of lovingkindness</h1><p class="lead">A stranger who paid for groceries. A neighbor who showed up with a meal. A coworker who noticed. Small acts of love deserve to be told, because every story makes it easier for someone else to try.</p>
+<p class="actions"><a class="btn" href="#share">Share your story</a></p>
 </div></section>
-<section class="band"><div class="wrap formgrid">
+<section class="band alt"><div class="wrap">
+<h2>Stories people have shared</h2>
+<div class="cards" id="story-list" data-mode="featured"><div class="story-empty"><p>The first stories are on their way. Have you seen someone show lovingkindness? <a href="#share">Be one of the first to share it.</a></p></div></div>
+<p class="actions" id="see-all" hidden><a class="btn ghost" href="/stories/all/">See all stories</a></p>
+</div></section>
+<section class="band" id="share"><div class="wrap formgrid">
 <div><h2>Share your story</h2>
 <div class="formbox"><iframe src="https://link.pfnls.com/widget/form/AHrPETm3ZoocX1e8KceI" style="width:100%;height:900px;border:none;border-radius:8px" id="inline-AHrPETm3ZoocX1e8KceI" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="SHARE A STORY" data-height="900" data-layout-iframe-id="inline-AHrPETm3ZoocX1e8KceI" data-form-id="AHrPETm3ZoocX1e8KceI" title="SHARE A STORY"></iframe></div>
 <script src="https://link.pfnls.com/js/form_embed.js" defer></script></div>
 <div class="side"><div class="card"><h3>What makes a good story</h3><dl class="facts"><div><dt>What happened</dt><dd>The small details, what was said and done</dd></div><div><dt>Who</dt><dd>First names only, or none at all</dd></div><div><dt>The ending</dt><dd>How it changed someone, maybe you</dd></div><div><dt>Length</dt><dd>A few sentences or a few paragraphs</dd></div></dl></div><div class="card"><p class="label">How we use stories</p><h3>Shared with care</h3><p>Hank reads every story. With your permission, we may share it on this site, in Love Challenge emails, or on social media, using only your first name and town, or anonymously if you prefer. We may shorten it for length. We never publish your email address.</p></div><div class="card"><p class="label">Want a weekly nudge?</p><h3>Take the LOVE Challenge</h3><p>One small act of love each week, sent by email.</p><p class="actions"><a class="btn" href="/love-challenge-signup/">Sign up free</a></p></div></div>
 </div></section>
-<!-- APPROVED STORIES: add a section here once Hank approves the first story. Only stories marked "Yes" on the form, first name and town only (or "Anonymous"). Template:
-<section class="band alt"><div class="wrap"><h2>Stories of lovingkindness</h2><div class="cards">
-<article class="card"><h3>STORY TITLE</h3><p>STORY TEXT</p><p class="note">Shared by FIRST NAME, TOWN</p></article>
-</div></div></section>
--->
 </main>
 <footer class="foot"><div class="wrap fgrid">
 <div><p class="fbrand">Serving.<b>LOVE</b></p><p class="motto">Intentional lovingkindness returns joy to the giver.</p><p>Serving.LOVE teaches ordinary people to love others on purpose.</p><p class="tag">Where caring is the strategy</p></div>
@@ -105,6 +115,33 @@ gtag('js',new Date());gtag('config','GT-KV6J4TKP');</script>
 </div>
 <div class="wrap legalbar"><p>© <span class="yr">2026</span> Serving.LOVE, a program of Educational Support Foundation. All rights reserved.</p><p><a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms-and-policies/">Terms &amp; Policies</a> · <a href="/contact/">Contact</a></p></div>
 </footer>
+<script>
+(function(){
+  var list=document.getElementById('story-list');if(!list)return;
+  var mode=list.getAttribute('data-mode');
+  fetch('/stories/stories.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(all){
+    all=all.filter(function(x){return x.approved===true});
+    all.sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
+    var show=mode==='all'?all:all.filter(function(x){return x.featured}).concat(all.filter(function(x){return !x.featured})).slice(0,6);
+    if(!show.length)return;
+    list.innerHTML='';
+    show.forEach(function(x){
+      var a=document.createElement('article');a.className='card story-card clamp';
+      if(x.title){var h=document.createElement('h3');h.textContent=x.title;a.appendChild(h);}
+      var t=document.createElement('p');t.className='story-text';t.textContent=x.story;a.appendChild(t);
+      var b=document.createElement('button');b.type='button';b.className='story-more';b.textContent='Read more';b.hidden=true;
+      b.addEventListener('click',function(){var open=a.classList.toggle('clamp');b.textContent=open?'Read more':'Show less';});
+      a.appendChild(b);
+      var by=document.createElement('p');by.className='note story-by';by.textContent='Shared by '+(x.name||'Anonymous')+(x.town?', '+x.town:'');a.appendChild(by);
+      list.appendChild(a);
+    });
+    function measure(){list.querySelectorAll('.story-card').forEach(function(c){var t=c.querySelector('.story-text'),b=c.querySelector('.story-more');if(c.classList.contains('clamp'))b.hidden=!(t.scrollHeight>t.clientHeight+2);});}
+    requestAnimationFrame(measure);window.addEventListener('load',measure);window.addEventListener('resize',measure);
+    var more=document.getElementById('see-all');
+    if(more&&all.length>=10)more.hidden=false;
+  }).catch(function(){});
+})();
+</script>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
