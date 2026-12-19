@@ -41,5 +41,5 @@ DNS and email are not touched at any step.
 
 ## Stories (/stories/)
 Approved stories live in `public/stories/stories.json`, an array of objects:
-`{"approved": true, "featured": false, "date": "YYYY-MM-DD", "name": "First name or Anonymous", "town": "Town, ST", "title": "...", "story": "..."}`.
+`{"approved": true, "featured": false, "date": "YYYY-MM-DD", "name": "First name or Anonymous", "town": "Town, ST", "title": "...", "story": "...", "credit": "optional, replaces the Shared by line (used for stories found online)"}`.
 Only entries with `"approved": true` are shown, and only stories whose sender chose to share them. `/stories/` shows up to 6 (featured first, then newest); the "See all stories" button and `/stories/all/` page appear once there are 10 approved stories. New stories arrive by the PubFunnels form SHARE A STORY (AHrPETm3ZoocX1e8KceI) and its workflow "SHARE A STORY Review", which emails Hank for review.
