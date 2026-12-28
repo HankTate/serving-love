@@ -5,9 +5,16 @@ ErrorDocument 404 /404.html
 Options -Indexes
 
 RewriteEngine On
+# One address for the site: www goes to https://serving.love
+RewriteCond %{HTTP_HOST} ^www\.serving\.love$ [NC]
+RewriteRule ^ https://serving.love%{REQUEST_URI} [L,R=301]
 # Force HTTPS
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Renamed pages from the old WordPress site
+RewriteRule ^about-hank/?$ /about-hank-tate/ [L,R=301]
+RewriteRule ^(for-)?organizations/?$ /pennies-for-praise/ [L,R=301]
+RewriteRule ^speaking/?$ /speaking-workshops/ [L,R=301]
 # Old URLs without a trailing slash
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME}/index.html -f
